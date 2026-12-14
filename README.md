@@ -10,6 +10,17 @@
 
 In this article, we will learn how to write a web scraper in Python using the PyQuery Library. We will first explore the basics and after that, we will also do a comparison of PyQuery with Beautifulsoup. So, let’s get started.
 
+- [What is PyQuery?](#what-is-pyquery)
+- [How to install PyQuery](#how-to-install-pyquery)
+- [Parsing DOM](#parsing-dom)
+- [PyQuery vs BeautifulSoup](#pyquery-vs-beautifulsoup)
+- [Conclusion](#conclusion)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
 ## What is PyQuery?
 
 PyQuery is a Python library that allows you to manipulate and extract data from HTML and XML documents. It provides a jQuery-like syntax and API, making it easy to work with web content in Python.
@@ -129,3 +140,58 @@ In conclusion, PyQuery is an easy-to-use Python library for working with HTML an
 While PyQuery is a powerful tool, it is not the only option available for working with HTML and XML documents in Python. Beautiful Soup is another popular library that offers a different syntax and API and is suitable for different use cases. Ultimately, the choice between PyQuery and Beautiful Soup will depend on your specific needs and preferences.
 
 In this article, we have introduced PyQuery and its capabilities, provided examples of how to use it, and compared it to Beautiful Soup. We hope that this information has been useful and that you are now better equipped to work with HTML and XML documents using PyQuery in your own projects.
+
+## Practical use cases
+
+| Use case | What it shows |
+| --- | --- |
+| Loading a document | HTML handed to `PyQuery` from a string, a file or a URL |
+| CSS selection | Elements picked out with the same selectors jQuery uses |
+| Reading values | Text, attributes and inner HTML pulled from the selected nodes |
+| Multiple matches | Iterating over a selection to collect every matching element |
+| Modifying the DOM | Nodes removed or altered before the document is read |
+| Library comparison | PyQuery set against Beautiful Soup on syntax, speed and features |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Is PyQuery a scraper?
+
+No — it is a parser. PyQuery takes HTML you already have and lets you query it; fetching the page is a separate job for `requests`, a browser, or [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877). It can load a URL directly as a convenience, but that is a thin wrapper and gives you no control over headers, retries or proxies.
+
+### PyQuery or Beautiful Soup?
+
+PyQuery if you already think in jQuery selectors and want chained operations; Beautiful Soup if you prefer a Pythonic API and need its tolerance for badly broken markup. Both use `lxml` under the hood, so raw parsing speed is similar. The comparison section above sets them side by side.
+
+### Does PyQuery support XPath?
+
+Not directly — its interface is CSS selectors. Because it is built on `lxml`, you can reach the underlying element tree and run XPath there when a query is easier to express that way.
+
+### Can it parse XML as well as HTML?
+
+Yes, with the parser set explicitly to `xml`. For XML-specific work such as namespaces, see [how to parse XML in Python](https://github.com/oxylabs/how-to-parse-xml-in-python).
+
+### What about pages that need JavaScript?
+
+PyQuery parses whatever markup you give it, so a page whose content is built in the browser will parse to nothing useful. Render it first — with a browser automation tool, or by letting [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877) return the finished HTML.
+
+## Learn more
+
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877) — managed fetching, rendering and parsing, and its [documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877)
+- [PyQuery on PyPI](https://pypi.org/project/pyquery/) — the library's own documentation
+- [Beautiful Soup parsing](https://github.com/oxylabs/beautiful-soup-parsing-tutorial) and [lxml](https://github.com/oxylabs/lxml-tutorial) — the alternatives compared above
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877)
+- [Web scraping tutorials](https://github.com/oxylabs/web-scraping-tutorials) — the full index of Oxylabs tutorial repositories
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=parse-html-pyquery&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
